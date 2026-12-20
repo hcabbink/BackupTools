@@ -1,0 +1,31 @@
+{
+  "class": "sensor",
+  "driverId": "homey:app:com.tesla.car:location",
+  "id": "5f74aa9c-1f35-4ceb-b5ea-fc06639c6964",
+  "name": "Tesla locatie",
+  "settings": {
+    "car_data_vin": "LRW3E7FS7RC033215",
+    "energy_value_constant": null,
+    "location_01_latitude": 0,
+    "location_01_longitude": 0,
+    "location_01_name": "",
+    "location_01_url": "",
+    "location_02_latitude": 0,
+    "location_02_longitude": 0,
+    "location_02_name": "",
+    "location_02_url": "",
+    "location_03_latitude": 0,
+    "location_03_longitude": 0,
+    "location_03_name": "",
+    "location_03_url": "",
+    "location_04_latitude": 0,
+    "location_04_longitude": 0,
+    "location_04_name": "",
+    "location_04_url": "",
+    "location_05_latitude": 0,
+    "location_05_longitude": 0,
+    "location_05_name": "",
+    "location_05_url": ""
+  },
+  "zone": "8ec41eee-7c5c-4772-8ffd-90cd475e2030"
+}

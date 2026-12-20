@@ -1,0 +1,14 @@
+{
+  "class": "socket",
+  "driverId": "homey:app:nl.smartwares:SH5-RPD-02A",
+  "id": "369d9fc3-d80e-4a5b-a560-48da1001ab61",
+  "name": "Lamp",
+  "settings": {
+    "energy_alwayson": false,
+    "energy_exclude": false,
+    "energy_value_off": 1,
+    "energy_value_on": 80,
+    "satellite_mode_antenna": "self"
+  },
+  "zone": "c9531a85-56a8-47cc-8291-8725dd49c13a"
+}

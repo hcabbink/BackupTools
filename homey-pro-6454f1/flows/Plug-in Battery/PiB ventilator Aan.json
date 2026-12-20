@@ -1,0 +1,71 @@
+{
+  "actions": [
+    {
+      "args": {
+        "text": "🌡️🥵",
+        "user": {
+          "athomId": "63932c7f7611880bb2b8a28e",
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "image": "https://api.athom.com/user/63932c7f7611880bb2b8a28e/avatar",
+          "name": "Herrie Abbink"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:mobile:push_text",
+      "uri": "homey:flowcardaction:homey:manager:mobile:push_text"
+    },
+    {
+      "args": {},
+      "group": "then",
+      "id": "homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:on",
+      "uri": "homey:flowcardaction:homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:on"
+    }
+  ],
+  "broken": false,
+  "conditions": [
+    {
+      "args": {
+        "time1": "07:00",
+        "time2": "22:00"
+      },
+      "group": "group1",
+      "id": "homey:manager:cron:time_between",
+      "uri": "homey:flowcardcondition:homey:manager:cron:time_between"
+    },
+    {
+      "args": {},
+      "group": "group1",
+      "id": "homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:on",
+      "inverted": true,
+      "uri": "homey:flowcardcondition:homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:on"
+    },
+    {
+      "args": {
+        "comparator": 30
+      },
+      "droptoken": "homey:device:f6955e75-2018-49a0-84bb-7978088731bc|measure_temperature",
+      "group": "group1",
+      "id": "homey:manager:logic:gt",
+      "uri": "homey:flowcardcondition:homey:manager:logic:gt"
+    },
+    {
+      "args": {
+        "state": "idle"
+      },
+      "group": "group1",
+      "id": "homey:device:e149975e-7681-439c-8d16-93666f008675:battery_charging_state_is",
+      "inverted": true,
+      "uri": "homey:flowcardcondition:homey:device:e149975e-7681-439c-8d16-93666f008675:battery_charging_state_is"
+    }
+  ],
+  "enabled": false,
+  "folder": "dd6c56f6-c8e8-4ace-9e9c-80838b12a3c6",
+  "id": "876e3b17-21b4-4558-ba34-ff5ea5314c1b",
+  "name": "PiB ventilator Aan",
+  "trigger": {
+    "args": {},
+    "id": "homey:device:f6955e75-2018-49a0-84bb-7978088731bc:measure_temperature_changed",
+    "uri": "homey:flowcardtrigger:homey:device:f6955e75-2018-49a0-84bb-7978088731bc:measure_temperature_changed"
+  },
+  "triggerable": true
+}

@@ -1,0 +1,300 @@
+{
+  "broken": false,
+  "cards": {
+    "act_push_start": {
+      "args": {
+        "text": "Tesla ⚡ Laden gestart (prijs onder limiet)",
+        "user": {
+          "athomId": "63932c7f7611880bb2b8a28e",
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "image": "https://api.athom.com/user/63932c7f7611880bb2b8a28e/avatar",
+          "name": "Herrie Abbink"
+        }
+      },
+      "id": "homey:manager:mobile:push_text",
+      "ownerUri": "homey:manager:mobile",
+      "type": "action",
+      "x": 2500,
+      "y": 420
+    },
+    "act_push_stop": {
+      "args": {
+        "text": "Tesla 🛑 Laden gestopt (prijs boven limiet)",
+        "user": {
+          "athomId": "63932c7f7611880bb2b8a28e",
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "image": "https://api.athom.com/user/63932c7f7611880bb2b8a28e/avatar",
+          "name": "Herrie Abbink"
+        }
+      },
+      "id": "homey:manager:mobile:push_text",
+      "ownerUri": "homey:manager:mobile",
+      "type": "action",
+      "x": 1800,
+      "y": 900
+    },
+    "act_start": {
+      "args": {
+        "action": "start"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_on",
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "action",
+      "x": 2500,
+      "y": 300
+    },
+    "act_stop": {
+      "args": {
+        "action": "stop"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_on",
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "action",
+      "x": 1800,
+      "y": 740
+    },
+    "act_wake": {
+      "args": {
+        "wait": "wait"
+      },
+      "id": "homey:device:695292ae-8b66-4cbe-ab4c-cfbe5d71578f:car_wake_up",
+      "outputSuccess": [
+        "act_start",
+        "act_push_start"
+      ],
+      "ownerUri": "homey:device:695292ae-8b66-4cbe-ab4c-cfbe5d71578f",
+      "type": "action",
+      "x": 2150,
+      "y": 360
+    },
+    "cond_home": {
+      "args": {
+        "distance": 150,
+        "location": {
+          "id": 0,
+          "latitude": 51.9738285,
+          "longitude": 5.6699161,
+          "name": "Thuis (Homey-locatie)",
+          "url": ""
+        }
+      },
+      "id": "homey:device:5f74aa9c-1f35-4ceb-b5ea-fc06639c6964:location_on_site",
+      "outputTrue": [
+        "cond_price_low",
+        "cond_price_high"
+      ],
+      "ownerUri": "homey:device:5f74aa9c-1f35-4ceb-b5ea-fc06639c6964",
+      "type": "condition",
+      "x": 450,
+      "y": 420
+    },
+    "cond_home_stop": {
+      "args": {
+        "distance": 150,
+        "location": {
+          "id": 0,
+          "latitude": 51.9738285,
+          "longitude": 5.6699161,
+          "name": "Thuis (Homey-locatie)",
+          "url": ""
+        }
+      },
+      "id": "homey:device:5f74aa9c-1f35-4ceb-b5ea-fc06639c6964:location_on_site",
+      "outputTrue": [
+        "cond_price_high"
+      ],
+      "ownerUri": "homey:device:5f74aa9c-1f35-4ceb-b5ea-fc06639c6964",
+      "type": "condition",
+      "x": 450,
+      "y": 580
+    },
+    "cond_is_charging": {
+      "args": {
+        "state": "Charging"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "outputTrue": [
+        "act_stop",
+        "act_push_stop"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "condition",
+      "x": 1350,
+      "y": 740
+    },
+    "cond_not_charging": {
+      "args": {
+        "state": "Charging"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "inverted": true,
+      "outputTrue": [
+        "cond_not_complete"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "condition",
+      "x": 1400,
+      "y": 420
+    },
+    "cond_not_complete": {
+      "args": {
+        "state": "Complete"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "inverted": true,
+      "outputTrue": [
+        "cond_soc_below_limit"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "condition",
+      "x": 1650,
+      "y": 420
+    },
+    "cond_not_disconnected": {
+      "args": {
+        "state": "Disconnected"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "inverted": true,
+      "outputTrue": [
+        "cond_not_charging"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "condition",
+      "x": 1150,
+      "y": 420
+    },
+    "cond_price_high": {
+      "args": {
+        "operator": "gt",
+        "value1": "{{ round([[homey:manager:energy|currentElectricityPrice]], 2) }}",
+        "value2": "[[homey:manager:logic|1511051c-7a00-4994-ad9f-48cb92408a6b]]"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "cond_is_charging"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 900,
+      "y": 740
+    },
+    "cond_price_low": {
+      "args": {
+        "operator": "lte",
+        "value1": "{{ round([[homey:manager:energy|currentElectricityPrice]], 2) }}",
+        "value2": "[[homey:manager:logic|1511051c-7a00-4994-ad9f-48cb92408a6b]]"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "cond_not_disconnected"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 900,
+      "y": 420
+    },
+    "cond_soc_below_limit": {
+      "args": {
+        "operator": "lt",
+        "value1": "[[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_soc_level]]",
+        "value2": "[[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_charge_limit_soc]]"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "act_wake"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 1900,
+      "y": 420
+    },
+    "delay_5m": {
+      "args": {
+        "delay": {
+          "multiplier": 60,
+          "number": "5"
+        }
+      },
+      "outputSuccess": [
+        "cond_home"
+      ],
+      "type": "delay",
+      "x": 225,
+      "y": 180
+    },
+    "start": {
+      "outputSuccess": [
+        "cond_home"
+      ],
+      "type": "start",
+      "x": 0,
+      "y": 100
+    },
+    "trig_cable": {
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_port_cable_changed",
+      "outputSuccess": [
+        "cond_home"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "trigger",
+      "x": 0,
+      "y": 420
+    },
+    "trig_charge_start": {
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_on_true",
+      "outputSuccess": [
+        "cond_home_stop"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "trigger",
+      "x": 0,
+      "y": 580
+    },
+    "trig_hourly": {
+      "args": {
+        "n": 1,
+        "type": "hour"
+      },
+      "id": "homey:manager:cron:every_nth",
+      "outputSuccess": [
+        "delay_5m"
+      ],
+      "ownerUri": "homey:manager:cron",
+      "type": "trigger",
+      "x": 0,
+      "y": 180
+    },
+    "trig_price": {
+      "id": "homey:manager:energy:dynamic_electricity_price_changed",
+      "outputSuccess": [
+        "cond_home"
+      ],
+      "ownerUri": "homey:manager:energy",
+      "type": "trigger",
+      "x": 0,
+      "y": 260
+    },
+    "trig_var": {
+      "args": {
+        "variable": {
+          "id": "1511051c-7a00-4994-ad9f-48cb92408a6b",
+          "name": "Tesla Maximale Laadprijs"
+        }
+      },
+      "id": "homey:manager:logic:variable_changed",
+      "outputSuccess": [
+        "cond_home"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "trigger",
+      "x": 0,
+      "y": 740
+    }
+  },
+  "enabled": true,
+  "folder": "49a01198-a28b-48bf-9ec1-4614b85d0b87",
+  "id": "017d6e22-138c-470f-8aea-bb34452fa984",
+  "name": "Tesla Slim Laden",
+  "triggerable": true
+}

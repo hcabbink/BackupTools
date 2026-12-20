@@ -1,0 +1,17 @@
+{
+  "class": "sensor",
+  "driverId": "homey:app:com.homewizard:watermeter",
+  "id": "a5fb32f3-0e1e-41ed-84c7-e4103be17fde",
+  "name": "Watermeter",
+  "settings": {
+    "cloud": 1,
+    "energy_cumulative_include": true,
+    "energy_exclude": false,
+    "energy_value_constant": null,
+    "leak_duration_minutes": 60,
+    "leak_flow_lpm": 15,
+    "offset_polling": 10,
+    "offset_water": 0
+  },
+  "zone": "0b6fd823-7f98-4fc8-86fe-12b4814a7716"
+}

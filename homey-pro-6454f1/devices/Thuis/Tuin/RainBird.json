@@ -1,0 +1,61 @@
+{
+  "class": "other",
+  "driverId": "homey:app:nl.nobrainerhomey.rainbird:rainbird",
+  "id": "9c756ef1-758a-4e47-95da-34da94b5d4d8",
+  "name": "RainBird",
+  "settings": {
+    "command_timeout_ms": 20000,
+    "controller_type": "esp_rzxe_lnk",
+    "daily_usage_target": 100,
+    "defaultIrrigationTime": 60,
+    "enableQueueing": false,
+    "enable_notifications": true,
+    "energy_value_off": null,
+    "energy_value_on": null,
+    "host": "192.168.1.65",
+    "model": "RC2",
+    "password": "WN5C56SS6PCNUMED",
+    "polling_rate": "smart",
+    "quick_action_zone": 1,
+    "rain_delay_days": 0,
+    "seasonal_adjustment": 0,
+    "seasonal_adjustment_mode": "automatic",
+    "visible_zone_count": 4,
+    "water_zone_1_liters_per_minute": 0,
+    "water_zone_1_usage_enabled": true,
+    "water_zone_2_liters_per_minute": 0,
+    "water_zone_2_usage_enabled": true,
+    "water_zone_3_liters_per_minute": 0,
+    "water_zone_3_usage_enabled": true,
+    "water_zone_4_liters_per_minute": 0,
+    "water_zone_4_usage_enabled": true,
+    "zones": [
+      {
+        "index": 1,
+        "name": "Achtertuin",
+        "waterUsageEnabled": true,
+        "waterUsagePerMinute": 0
+      },
+      {
+        "index": 2,
+        "name": "Voortuin",
+        "waterUsageEnabled": true,
+        "waterUsagePerMinute": 0
+      },
+      {
+        "index": 3,
+        "name": "Zone 3",
+        "waterUsageEnabled": true,
+        "waterUsagePerMinute": 0
+      },
+      {
+        "index": 4,
+        "name": "Zone 4",
+        "waterUsageEnabled": true,
+        "waterUsagePerMinute": 0
+      }
+    ],
+    "zonesAvailable": 4
+  },
+  "zone": "31497a12-4519-4ede-9fee-e15e6c2e40cb"
+}

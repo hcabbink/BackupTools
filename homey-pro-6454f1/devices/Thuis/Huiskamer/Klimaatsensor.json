@@ -1,0 +1,23 @@
+{
+  "class": "sensor",
+  "driverId": "homey:app:com.xiaomi-mi:weather",
+  "id": "f6955e75-2018-49a0-84bb-7978088731bc",
+  "name": "Klimaatsensor",
+  "settings": {
+    "aqara_firmware_version": "0.0.0_0005",
+    "climate_exclude": false,
+    "humidity_decimals": "1",
+    "humidity_offset": 0,
+    "pressure_offset": 0,
+    "temperature_decimals": "1",
+    "temperature_offset": 0,
+    "zb_device_type": "enddevice",
+    "zb_ieee_address": "00:15:8d:00:08:e0:25:6e",
+    "zb_manufacturer_name": "LUMI",
+    "zb_product_id": "lumi.weather",
+    "zb_receive_when_idle": "⨯",
+    "zb_sw_build_id": "",
+    "zb_touchlink_group_ids": ""
+  },
+  "zone": "c9531a85-56a8-47cc-8291-8725dd49c13a"
+}

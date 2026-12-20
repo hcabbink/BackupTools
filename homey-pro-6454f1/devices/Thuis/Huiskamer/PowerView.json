@@ -1,0 +1,14 @@
+{
+  "class": "other",
+  "driverId": "homey:app:nl.luxaflex.powerview:nl.luxaflex.powerview.hub.gen3",
+  "id": "591c3566-e7d8-4920-b619-1cb51dbad041",
+  "name": "PowerView",
+  "settings": {
+    "apiVersion": "3",
+    "energy_value_constant": null,
+    "ip": "192.168.1.185",
+    "update_interval": 15,
+    "update_shade_ips": false
+  },
+  "zone": "c9531a85-56a8-47cc-8291-8725dd49c13a"
+}

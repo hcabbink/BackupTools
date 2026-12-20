@@ -1,0 +1,22 @@
+{
+  "actions": [
+    {
+      "args": {},
+      "group": "then",
+      "id": "homey:device:e2278116-7260-4a54-ac3d-ae4996ca011e:set-battery-to-zero-mode",
+      "uri": "homey:flowcardaction:homey:device:e2278116-7260-4a54-ac3d-ae4996ca011e:set-battery-to-zero-mode"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "dd6c56f6-c8e8-4ace-9e9c-80838b12a3c6",
+  "id": "3e97d513-d6a9-4b01-9fac-aa9a2370cffb",
+  "name": "Zet Batterij Nom",
+  "trigger": {
+    "args": {},
+    "id": "homey:manager:flow:programmatic_trigger",
+    "uri": "homey:flowcardtrigger:homey:manager:flow:programmatic_trigger"
+  },
+  "triggerable": true
+}

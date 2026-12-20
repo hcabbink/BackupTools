@@ -1,0 +1,57 @@
+{
+  "actions": [
+    {
+      "args": {
+        "action": "start"
+      },
+      "group": "then",
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_on",
+      "uri": "homey:flowcardaction:homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_on"
+    },
+    {
+      "args": {
+        "text": "Tesla ⚡",
+        "user": {
+          "athomId": "63932c7f7611880bb2b8a28e",
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "image": "https://api.athom.com/user/63932c7f7611880bb2b8a28e/avatar",
+          "name": "Herrie Abbink"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:mobile:push_text",
+      "uri": "homey:flowcardaction:homey:manager:mobile:push_text"
+    }
+  ],
+  "broken": false,
+  "conditions": [
+    {
+      "args": {
+        "comparator": 0.35
+      },
+      "droptoken": "homey:manager:energy|currentElectricityPrice",
+      "group": "group1",
+      "id": "homey:manager:logic:lt",
+      "uri": "homey:flowcardcondition:homey:manager:logic:lt"
+    },
+    {
+      "args": {
+        "state": "Charging"
+      },
+      "group": "group1",
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "inverted": true,
+      "uri": "homey:flowcardcondition:homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state"
+    }
+  ],
+  "enabled": false,
+  "folder": "49a01198-a28b-48bf-9ec1-4614b85d0b87",
+  "id": "4d620b04-cb2a-4fc3-a5a2-eefc93a3f746",
+  "name": "Opladen starten",
+  "trigger": {
+    "args": {},
+    "id": "homey:manager:energy:dynamic_electricity_price_changed",
+    "uri": "homey:flowcardtrigger:homey:manager:energy:dynamic_electricity_price_changed"
+  },
+  "triggerable": true
+}

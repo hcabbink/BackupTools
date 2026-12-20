@@ -1,0 +1,13 @@
+{
+  "class": "socket",
+  "driverId": "homey:app:nl.smartwares:SH5-RPD-02A",
+  "id": "aae2ee31-53fa-4779-81dc-6c2dabc77197",
+  "name": "Kerst",
+  "settings": {
+    "energy_alwayson": false,
+    "energy_value_off": null,
+    "energy_value_on": null,
+    "satellite_mode_antenna": "self"
+  },
+  "zone": "7b211e02-e4bc-47b3-81db-853ac2c7aa47"
+}

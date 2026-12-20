@@ -1,0 +1,19 @@
+{
+  "class": "sensor",
+  "driverId": "homey:app:com.thirdreality.app:soil_moisture_sensor_gen2",
+  "id": "e392d9ab-f095-4762-bf9e-c36bfd24f829",
+  "name": "Vocht Voor",
+  "settings": {
+    "climate_exclude": false,
+    "humidity_poll_interval": 65535,
+    "temperature_poll_interval": 65535,
+    "zb_device_type": "enddevice",
+    "zb_ieee_address": "7c:3e:82:37:fa:8e:00:00",
+    "zb_manufacturer_name": "Third Reality, Inc",
+    "zb_product_id": "3RSM0347Z",
+    "zb_receive_when_idle": "⨯",
+    "zb_sw_build_id": "v1.00.21",
+    "zb_touchlink_group_ids": ""
+  },
+  "zone": "31497a12-4519-4ede-9fee-e15e6c2e40cb"
+}

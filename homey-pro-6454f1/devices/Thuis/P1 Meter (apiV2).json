@@ -1,0 +1,23 @@
+{
+  "class": "sensor",
+  "driverId": "homey:app:com.homewizard:energy_v2",
+  "id": "e2278116-7260-4a54-ac3d-ae4996ca011e",
+  "name": "P1 Meter (apiV2)",
+  "settings": {
+    "baseload_notifications": true,
+    "cloud": 1,
+    "debug_logging": false,
+    "energy_cumulative_include": true,
+    "energy_exclude": false,
+    "grid_phase_amps": 40,
+    "mode": "predictive",
+    "phase_overload_notifications": true,
+    "polling_interval": 10,
+    "show_gas": true,
+    "show_water": true,
+    "url": "https://192.168.1.25",
+    "use_polling": true,
+    "ws_throttle_ms": 2
+  },
+  "zone": "0b6fd823-7f98-4fc8-86fe-12b4814a7716"
+}

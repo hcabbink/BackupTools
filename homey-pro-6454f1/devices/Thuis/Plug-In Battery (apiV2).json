@@ -1,0 +1,13 @@
+{
+  "class": "battery",
+  "driverId": "homey:app:com.homewizard:plugin_battery",
+  "id": "e149975e-7681-439c-8d16-93666f008675",
+  "name": "Plug-In Battery (apiV2)",
+  "settings": {
+    "energy_exclude": false,
+    "polling_interval": 10,
+    "url": "https://192.168.1.203",
+    "use_polling": true
+  },
+  "zone": "0b6fd823-7f98-4fc8-86fe-12b4814a7716"
+}

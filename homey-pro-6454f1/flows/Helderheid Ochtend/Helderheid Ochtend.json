@@ -1,0 +1,35 @@
+{
+  "actions": [
+    {
+      "args": {
+        "nl.luxaflex.powerview.sceneAutocomplete": {
+          "id": 77,
+          "name": "Woonkamer - Woonkamer Open"
+        }
+      },
+      "group": "then",
+      "id": "homey:device:591c3566-e7d8-4920-b619-1cb51dbad041:nl.luxaflex.powerview.actions.sceneSet",
+      "uri": "homey:flowcardaction:homey:device:591c3566-e7d8-4920-b619-1cb51dbad041:nl.luxaflex.powerview.actions.sceneSet"
+    },
+    {
+      "args": {},
+      "group": "then",
+      "id": "homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:on",
+      "uri": "homey:flowcardaction:homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:on"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "895700f8-10ae-4b56-8f21-8d75d064f2f0",
+  "id": "745d5d5a-e356-4fa1-9ec8-d0076304f3df",
+  "name": "Helderheid Ochtend",
+  "trigger": {
+    "args": {
+      "time": "07:00"
+    },
+    "id": "homey:manager:cron:time_exactly",
+    "uri": "homey:flowcardtrigger:homey:manager:cron:time_exactly"
+  },
+  "triggerable": true
+}

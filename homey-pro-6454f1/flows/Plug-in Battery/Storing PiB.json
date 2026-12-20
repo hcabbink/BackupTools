@@ -1,0 +1,30 @@
+{
+  "actions": [
+    {
+      "args": {
+        "text": "Storing PiB 🚨",
+        "user": {
+          "athomId": "63932c7f7611880bb2b8a28e",
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "image": "https://api.athom.com/user/63932c7f7611880bb2b8a28e/avatar",
+          "name": "Herrie Abbink"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:mobile:push_text_critical",
+      "uri": "homey:flowcardaction:homey:manager:mobile:push_text_critical"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "dd6c56f6-c8e8-4ace-9e9c-80838b12a3c6",
+  "id": "fa7d6eb9-3d59-4ab0-bc0c-24f797b3fb42",
+  "name": "Storing PiB",
+  "trigger": {
+    "args": {},
+    "id": "homey:device:e149975e-7681-439c-8d16-93666f008675:battery_unresponsive",
+    "uri": "homey:flowcardtrigger:homey:device:e149975e-7681-439c-8d16-93666f008675:battery_unresponsive"
+  },
+  "triggerable": true
+}

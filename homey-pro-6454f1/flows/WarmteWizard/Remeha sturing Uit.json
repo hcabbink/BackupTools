@@ -1,0 +1,24 @@
+{
+  "actions": [
+    {
+      "args": {
+        "enabled": false
+      },
+      "group": "then",
+      "id": "homey:device:a3506904-6dea-4f18-916b-fa12ead4116e:steering",
+      "uri": "homey:flowcardaction:homey:device:a3506904-6dea-4f18-916b-fa12ead4116e:steering"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "c99d3cef-2fb4-4bb8-8983-caa9045acff7",
+  "id": "087900d2-bc8a-494c-b46b-213aff52050c",
+  "name": "Remeha sturing Uit",
+  "trigger": {
+    "args": {},
+    "id": "homey:manager:flow:programmatic_trigger",
+    "uri": "homey:flowcardtrigger:homey:manager:flow:programmatic_trigger"
+  },
+  "triggerable": true
+}

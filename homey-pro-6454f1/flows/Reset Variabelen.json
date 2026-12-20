@@ -1,0 +1,90 @@
+{
+  "actions": [
+    {
+      "args": {
+        "value": false,
+        "variable": {
+          "id": "03069c4c-d3f4-4792-ba02-09706d2cb40e",
+          "name": "Helderheid"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:manager:logic"
+    },
+    {
+      "args": {
+        "value": false,
+        "variable": {
+          "id": "40400f6f-7b22-4aa8-8356-9b4fd5444fd7",
+          "name": "Beweging "
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:manager:logic"
+    },
+    {
+      "args": {
+        "value": false,
+        "variable": {
+          "id": "7834b46b-9ad0-4a17-98c8-46f37bef3da3",
+          "name": "Zon"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:manager:logic"
+    },
+    {
+      "args": {
+        "value": false,
+        "variable": {
+          "id": "bc988289-0e4e-4a5e-8234-769f839ac267",
+          "name": "Vermogen"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:manager:logic"
+    },
+    {
+      "args": {
+        "value": false,
+        "variable": {
+          "id": "cfee70e1-3075-46b2-a3d2-1dafa211778c",
+          "name": "Water"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:manager:logic"
+    },
+    {
+      "args": {
+        "value": false,
+        "variable": {
+          "id": "829ec368-363c-496b-84d5-ae7d277b8aea",
+          "name": "Verlichting"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:flowcardaction:homey:manager:logic:variable_set_boolean"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": null,
+  "id": "a21c1823-02eb-4ca2-bfd9-dccb78b409b4",
+  "name": "Reset Variabelen",
+  "trigger": {
+    "args": {
+      "time": "00:00"
+    },
+    "id": "homey:manager:cron:time_exactly",
+    "uri": "homey:manager:cron"
+  },
+  "triggerable": true
+}

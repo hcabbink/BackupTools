@@ -1,0 +1,24 @@
+{
+  "actions": [
+    {
+      "args": {},
+      "group": "then",
+      "id": "homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:off",
+      "uri": "homey:flowcardaction:homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:off"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "895700f8-10ae-4b56-8f21-8d75d064f2f0",
+  "id": "8051fd2e-0c7f-4c28-a4e7-665416885bdf",
+  "name": "Kerst uit",
+  "trigger": {
+    "args": {
+      "time": "08:15"
+    },
+    "id": "homey:manager:cron:time_exactly",
+    "uri": "homey:flowcardtrigger:homey:manager:cron:time_exactly"
+  },
+  "triggerable": true
+}

@@ -1,0 +1,10 @@
+{
+  "class": "solarpanel",
+  "driverId": "homey:app:nl.zonneplan:inverter",
+  "id": "5002f4cd-a49e-4523-8d27-47bc3f81ba41",
+  "name": "Zonneplan",
+  "settings": {
+    "energy_exclude": false
+  },
+  "zone": "0b6fd823-7f98-4fc8-86fe-12b4814a7716"
+}

@@ -1,0 +1,22 @@
+{
+  "actions": [
+    {
+      "args": {},
+      "group": "then",
+      "id": "homey:device:e2278116-7260-4a54-ac3d-ae4996ca011e:set-battery-to-standby-mode",
+      "uri": "homey:flowcardaction:homey:device:e2278116-7260-4a54-ac3d-ae4996ca011e:set-battery-to-standby-mode"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "c99d3cef-2fb4-4bb8-8983-caa9045acff7",
+  "id": "7ed9f528-e99e-4e90-bdc2-551e6b3ba1de",
+  "name": "Batterij pauzeren",
+  "trigger": {
+    "args": {},
+    "id": "homey:manager:flow:programmatic_trigger",
+    "uri": "homey:flowcardtrigger:homey:manager:flow:programmatic_trigger"
+  },
+  "triggerable": true
+}

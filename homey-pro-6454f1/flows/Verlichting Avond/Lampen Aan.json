@@ -1,0 +1,61 @@
+{
+  "actions": [
+    {
+      "args": {
+        "value": true,
+        "variable": {
+          "id": "829ec368-363c-496b-84d5-ae7d277b8aea",
+          "name": "Verlichting"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:flowcardaction:homey:manager:logic:variable_set_boolean"
+    },
+    {
+      "args": {},
+      "group": "then",
+      "id": "homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:on",
+      "uri": "homey:flowcardaction:homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:on"
+    }
+  ],
+  "broken": false,
+  "conditions": [
+    {
+      "args": {
+        "comparator": 36
+      },
+      "droptoken": "measure_luminance",
+      "group": "group1",
+      "id": "homey:manager:logic:lt",
+      "uri": "homey:flowcardcondition:homey:manager:logic:lt"
+    },
+    {
+      "args": {
+        "time1": "16:30",
+        "time2": "22:30"
+      },
+      "group": "group1",
+      "id": "homey:manager:cron:time_between",
+      "uri": "homey:flowcardcondition:homey:manager:cron:time_between"
+    },
+    {
+      "args": {},
+      "droptoken": "homey:manager:logic|829ec368-363c-496b-84d5-ae7d277b8aea",
+      "group": "group1",
+      "id": "homey:manager:logic:equal_boolean",
+      "inverted": true,
+      "uri": "homey:flowcardcondition:homey:manager:logic:equal_boolean"
+    }
+  ],
+  "enabled": true,
+  "folder": "b80a5d29-75cf-4ac0-b46e-f16453ed4e2e",
+  "id": "196e182e-77d4-4b3d-b338-a87e28407a87",
+  "name": "Lampen Aan",
+  "trigger": {
+    "args": {},
+    "id": "homey:device:5c0a7ac7-3749-4015-bf52-28d20db2be16:measure_luminance_changed",
+    "uri": "homey:flowcardtrigger:homey:device:5c0a7ac7-3749-4015-bf52-28d20db2be16:measure_luminance_changed"
+  },
+  "triggerable": false
+}

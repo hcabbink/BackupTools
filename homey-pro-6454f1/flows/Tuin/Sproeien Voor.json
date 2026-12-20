@@ -1,0 +1,42 @@
+{
+  "actions": [
+    {
+      "args": {
+        "text": "Voor 💦",
+        "user": {
+          "athomId": "63932c7f7611880bb2b8a28e",
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "image": "https://api.athom.com/user/63932c7f7611880bb2b8a28e/avatar",
+          "name": "Herrie Abbink"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:mobile:push_text",
+      "uri": "homey:flowcardaction:homey:manager:mobile:push_text"
+    }
+  ],
+  "broken": false,
+  "conditions": [
+    {
+      "args": {
+        "comparator": 20
+      },
+      "droptoken": "homey:device:e392d9ab-f095-4762-bf9e-c36bfd24f829|measure_moisture",
+      "group": "group1",
+      "id": "homey:manager:logic:lt",
+      "uri": "homey:flowcardcondition:homey:manager:logic:lt"
+    }
+  ],
+  "enabled": true,
+  "folder": "f4727ff1-22b3-4dba-81b8-3b38ed3327a2",
+  "id": "abc3380f-8390-499c-acff-adc54c3fefab",
+  "name": "Sproeien Voor",
+  "trigger": {
+    "args": {
+      "time": "20:30"
+    },
+    "id": "homey:manager:cron:time_exactly",
+    "uri": "homey:flowcardtrigger:homey:manager:cron:time_exactly"
+  },
+  "triggerable": true
+}

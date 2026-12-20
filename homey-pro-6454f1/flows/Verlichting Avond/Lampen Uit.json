@@ -1,0 +1,36 @@
+{
+  "actions": [
+    {
+      "args": {
+        "value": false,
+        "variable": {
+          "id": "829ec368-363c-496b-84d5-ae7d277b8aea",
+          "name": "Verlichting"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:flowcardaction:homey:manager:logic:variable_set_boolean"
+    },
+    {
+      "args": {},
+      "group": "then",
+      "id": "homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:off",
+      "uri": "homey:flowcardaction:homey:device:aae2ee31-53fa-4779-81dc-6c2dabc77197:off"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "b80a5d29-75cf-4ac0-b46e-f16453ed4e2e",
+  "id": "53b65778-11c9-4cb6-b3ca-02425e585169",
+  "name": "Lampen Uit",
+  "trigger": {
+    "args": {
+      "time": "22:30"
+    },
+    "id": "homey:manager:cron:time_exactly",
+    "uri": "homey:flowcardtrigger:homey:manager:cron:time_exactly"
+  },
+  "triggerable": true
+}

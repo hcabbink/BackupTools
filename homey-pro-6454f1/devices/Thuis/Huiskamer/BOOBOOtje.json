@@ -1,0 +1,8 @@
+{
+  "class": "vacuumcleaner",
+  "driverId": "homey:app:com.ecovacs.deebot:deebot",
+  "id": "6bb246b7-e990-4e2b-95ac-06b3bd2020a3",
+  "name": "BOOBOOtje",
+  "settings": {},
+  "zone": "c9531a85-56a8-47cc-8291-8725dd49c13a"
+}

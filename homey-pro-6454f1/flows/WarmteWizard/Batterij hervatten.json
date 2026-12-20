@@ -1,0 +1,22 @@
+{
+  "actions": [
+    {
+      "args": {},
+      "group": "then",
+      "id": "homey:device:e2278116-7260-4a54-ac3d-ae4996ca011e:set-battery-to-predictive-mode",
+      "uri": "homey:flowcardaction:homey:device:e2278116-7260-4a54-ac3d-ae4996ca011e:set-battery-to-predictive-mode"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "c99d3cef-2fb4-4bb8-8983-caa9045acff7",
+  "id": "bbc15846-8cc7-46d5-98ff-35c2764de74b",
+  "name": "Batterij hervatten",
+  "trigger": {
+    "args": {},
+    "id": "homey:manager:flow:programmatic_trigger",
+    "uri": "homey:flowcardtrigger:homey:manager:flow:programmatic_trigger"
+  },
+  "triggerable": true
+}

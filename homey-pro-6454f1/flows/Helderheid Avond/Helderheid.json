@@ -1,0 +1,40 @@
+{
+  "actions": [
+    {
+      "args": {
+        "nl.luxaflex.powerview.sceneAutocomplete": {
+          "id": 22,
+          "name": "Woonkamer - Woonkamer Sluiten"
+        }
+      },
+      "group": "then",
+      "id": "homey:device:591c3566-e7d8-4920-b619-1cb51dbad041:nl.luxaflex.powerview.actions.sceneSet",
+      "uri": "homey:flowcardaction:homey:device:591c3566-e7d8-4920-b619-1cb51dbad041:nl.luxaflex.powerview.actions.sceneSet"
+    }
+  ],
+  "broken": false,
+  "conditions": [
+    {
+      "args": {},
+      "droptoken": "homey:manager:logic|03069c4c-d3f4-4792-ba02-09706d2cb40e",
+      "group": "group1",
+      "id": "homey:manager:logic:equal_boolean",
+      "uri": "homey:manager:logic"
+    }
+  ],
+  "enabled": true,
+  "folder": "63ec6cd1-2401-4cab-8a76-458f619c1cf8",
+  "id": "6158224d-97b9-4ee5-bf81-0bd7a083f406",
+  "name": "Helderheid",
+  "trigger": {
+    "args": {
+      "variable": {
+        "id": "03069c4c-d3f4-4792-ba02-09706d2cb40e",
+        "name": "Helderheid"
+      }
+    },
+    "id": "homey:manager:logic:variable_changed",
+    "uri": "homey:manager:logic"
+  },
+  "triggerable": true
+}

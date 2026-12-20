@@ -1,0 +1,69 @@
+{
+  "actions": [
+    {
+      "args": {
+        "value": true,
+        "variable": {
+          "id": "03069c4c-d3f4-4792-ba02-09706d2cb40e",
+          "name": "Helderheid"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:manager:logic"
+    },
+    {
+      "args": {
+        "text": "🌒",
+        "user": {
+          "athomId": "63932c7f7611880bb2b8a28e",
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "image": "https://api.athom.com/user/63932c7f7611880bb2b8a28e/avatar",
+          "name": "Herrie Abbink"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:mobile:push_text",
+      "uri": "homey:flowcardaction:homey:manager:mobile:push_text"
+    }
+  ],
+  "broken": false,
+  "conditions": [
+    {
+      "args": {
+        "comparator": 9
+      },
+      "droptoken": "measure_luminance",
+      "group": "group1",
+      "id": "homey:manager:logic:lt",
+      "uri": "homey:manager:logic"
+    },
+    {
+      "args": {
+        "time1": "16:00",
+        "time2": "22:30"
+      },
+      "group": "group1",
+      "id": "homey:manager:cron:time_between",
+      "uri": "homey:manager:cron"
+    },
+    {
+      "args": {},
+      "droptoken": "homey:manager:logic|03069c4c-d3f4-4792-ba02-09706d2cb40e",
+      "group": "group1",
+      "id": "homey:manager:logic:equal_boolean",
+      "inverted": true,
+      "uri": "homey:manager:logic"
+    }
+  ],
+  "enabled": true,
+  "folder": "63ec6cd1-2401-4cab-8a76-458f619c1cf8",
+  "id": "615536d8-8e21-4321-8590-74bfcb1250a9",
+  "name": "Helderheid Start",
+  "trigger": {
+    "args": {},
+    "id": "homey:device:5c0a7ac7-3749-4015-bf52-28d20db2be16:measure_luminance_changed",
+    "uri": "homey:flowcardtrigger:homey:device:5c0a7ac7-3749-4015-bf52-28d20db2be16:measure_luminance_changed"
+  },
+  "triggerable": false
+}

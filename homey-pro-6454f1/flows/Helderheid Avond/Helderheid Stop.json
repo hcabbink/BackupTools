@@ -1,0 +1,30 @@
+{
+  "actions": [
+    {
+      "args": {
+        "value": false,
+        "variable": {
+          "id": "03069c4c-d3f4-4792-ba02-09706d2cb40e",
+          "name": "Helderheid"
+        }
+      },
+      "group": "then",
+      "id": "homey:manager:logic:variable_set_boolean",
+      "uri": "homey:manager:logic"
+    }
+  ],
+  "broken": false,
+  "conditions": [],
+  "enabled": true,
+  "folder": "63ec6cd1-2401-4cab-8a76-458f619c1cf8",
+  "id": "a85e9a81-13ab-4e8e-b14e-07e634d38ed7",
+  "name": "Helderheid Stop",
+  "trigger": {
+    "args": {
+      "time": "22:30"
+    },
+    "id": "homey:manager:cron:time_exactly",
+    "uri": "homey:manager:cron"
+  },
+  "triggerable": true
+}

@@ -1,0 +1,14 @@
+{
+  "class": "sensor",
+  "driverId": "homey:app:com.tesla.car:battery",
+  "id": "1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+  "name": "Tesla batterij",
+  "settings": {
+    "battery_charge_power": false,
+    "battery_charge_power_location": "-1",
+    "battery_charge_power_meter": false,
+    "car_data_vin": "LRW3E7FS7RC033215",
+    "energy_value_constant": null
+  },
+  "zone": "8ec41eee-7c5c-4772-8ffd-90cd475e2030"
+}
