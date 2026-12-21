@@ -1,0 +1,11 @@
+{
+  "class": "sensor",
+  "driverId": "homey:app:app.lrvdlinden.backuptools:status",
+  "id": "c408163a-99f8-4e2f-ac62-d0d687ab8953",
+  "name": "BackupTools",
+  "settings": {
+    "energy_exclude": false,
+    "energy_value_constant": 0
+  },
+  "zone": "0b6fd823-7f98-4fc8-86fe-12b4814a7716"
+}
