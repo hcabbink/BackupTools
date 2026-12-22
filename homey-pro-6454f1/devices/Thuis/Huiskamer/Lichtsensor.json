@@ -1,16 +1,16 @@
 {
   "class": "sensor",
   "driverId": "homey:app:com.xiaomi-mi:sen_ill.mgl01",
-  "id": "5c0a7ac7-3749-4015-bf52-28d20db2be16",
+  "id": "932ee835-5239-482e-b0f7-1aab0972b030",
   "name": "Lichtsensor",
   "settings": {
-    "aqara_firmware_version": "",
+    "aqara_firmware_version": "0.0.0_0027",
     "zb_device_type": "enddevice",
     "zb_ieee_address": "54:ef:44:10:00:0a:32:09",
-    "zb_manufacturer_name": "",
+    "zb_manufacturer_name": "XIAOMI",
     "zb_product_id": "lumi.sen_ill.mgl01",
     "zb_receive_when_idle": "⨯",
-    "zb_sw_build_id": "",
+    "zb_sw_build_id": "2019",
     "zb_touchlink_group_ids": ""
   },
   "zone": "c9531a85-56a8-47cc-8291-8725dd49c13a"

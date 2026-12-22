@@ -54,8 +54,8 @@
   "name": "Lampen Aan",
   "trigger": {
     "args": {},
-    "id": "homey:device:5c0a7ac7-3749-4015-bf52-28d20db2be16:measure_luminance_changed",
-    "uri": "homey:flowcardtrigger:homey:device:5c0a7ac7-3749-4015-bf52-28d20db2be16:measure_luminance_changed"
+    "id": "homey:device:932ee835-5239-482e-b0f7-1aab0972b030:measure_luminance_changed",
+    "uri": "homey:flowcardtrigger:homey:device:932ee835-5239-482e-b0f7-1aab0972b030:measure_luminance_changed"
   },
   "triggerable": false
 }
