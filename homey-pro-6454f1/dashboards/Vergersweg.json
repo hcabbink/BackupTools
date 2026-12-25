@@ -1,0 +1,137 @@
+{
+  "columns": [
+    {
+      "id": "2e700b75-e217-4fff-bc4d-278aa6767521",
+      "widgets": [
+        {
+          "data": {},
+          "id": "3f51995d-3241-41ea-8280-05189b6a2e55",
+          "title": null,
+          "titleHidden": true,
+          "titleModified": false,
+          "type": "devices_favorites"
+        },
+        {
+          "data": {
+            "logId": "homey:device:a5fb32f3-0e1e-41ed-84c7-e4103be17fde:measure_water",
+            "resolution": "last6Hours"
+          },
+          "id": "9456d811-9872-4b6e-8ccb-44f8e41abd6e",
+          "title": null,
+          "titleHidden": true,
+          "titleModified": false,
+          "type": "insights_chart_line"
+        },
+        {
+          "data": {
+            "darkMode": true,
+            "deviceId": "e2278116-7260-4a54-ac3d-ae4996ca011e"
+          },
+          "id": "deb9e06e-dad0-4dae-8bc7-3525b726c5c7",
+          "title": "Electriciteit",
+          "titleHidden": false,
+          "titleModified": true,
+          "type": "energy_usage"
+        }
+      ]
+    },
+    {
+      "id": "8dfc8a8f-bf4c-48c0-a537-8aec6b85bd96",
+      "widgets": [
+        {
+          "data": {
+            "capabilitiesIds": [
+              "312552cb-d1b5-476f-be39-f13293a15351:measure_temperature",
+              "312552cb-d1b5-476f-be39-f13293a15351:measure_temperature_outside"
+            ]
+          },
+          "id": "2c66a0aa-9eb3-4dd7-bfb7-1f6bbe5f0f46",
+          "title": null,
+          "titleHidden": true,
+          "titleModified": false,
+          "type": "sensors_selection"
+        },
+        {
+          "data": {
+            "capabilitiesIds": [
+              "f6955e75-2018-49a0-84bb-7978088731bc:measure_temperature",
+              "f6955e75-2018-49a0-84bb-7978088731bc:measure_humidity"
+            ]
+          },
+          "id": "46ae95bb-8817-4310-8faa-9960b6f07b82",
+          "title": null,
+          "titleHidden": true,
+          "titleModified": false,
+          "type": "sensors_selection"
+        },
+        {
+          "data": {
+            "darkMode": true,
+            "logId": "homey:device:63a61e6c-b1a6-46bd-9341-21006923d40f:energy_power",
+            "resolution": "last6Hours"
+          },
+          "id": "ee22fbf9-22d8-4e1c-937e-4e9f33bc0e8e",
+          "title": null,
+          "titleHidden": true,
+          "titleModified": false,
+          "type": "insights_chart_line"
+        },
+        {
+          "data": {
+            "darkMode": true,
+            "logId": "homey:device:e2278116-7260-4a54-ac3d-ae4996ca011e:measure_gas",
+            "resolution": "last6Hours"
+          },
+          "id": "1e7612f0-7b64-4617-8796-5a566335f511",
+          "title": "Gasverbruik ",
+          "titleHidden": true,
+          "titleModified": true,
+          "type": "insights_chart_line"
+        }
+      ]
+    },
+    {
+      "id": "fbf3ef94-b2ff-4e43-a752-a1a7415216a7",
+      "widgets": [
+        {
+          "data": {
+            "darkMode": true,
+            "logId": "homey:device:f6955e75-2018-49a0-84bb-7978088731bc:measure_temperature",
+            "resolution": "last6Hours"
+          },
+          "id": "5430fa13-0b4e-4e10-9634-ec11cffbb9ae",
+          "title": null,
+          "titleHidden": true,
+          "titleModified": false,
+          "type": "insights_chart_line"
+        },
+        {
+          "data": {
+            "darkMode": true,
+            "logId": "homey:device:f6955e75-2018-49a0-84bb-7978088731bc:measure_humidity",
+            "resolution": "last6Hours"
+          },
+          "id": "f9296661-a40a-4eed-ae27-9a2b0e57aa16",
+          "title": null,
+          "titleHidden": true,
+          "titleModified": false,
+          "type": "insights_chart_line"
+        },
+        {
+          "data": {
+            "darkMode": true,
+            "logId": "homey:device:5002f4cd-a49e-4523-8d27-47bc3f81ba41:energy_power",
+            "resolution": "last6Hours"
+          },
+          "id": "dcbc16e9-dc39-471c-b71a-5bd6c7f6bf6b",
+          "title": null,
+          "titleHidden": true,
+          "titleModified": false,
+          "type": "insights_chart_line"
+        }
+      ]
+    }
+  ],
+  "id": "de164934-d208-4a51-9ce4-bb4c843fc85e",
+  "name": "Vergersweg"
+}
