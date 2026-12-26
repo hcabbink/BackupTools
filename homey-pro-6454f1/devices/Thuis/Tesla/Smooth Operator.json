@@ -7,7 +7,7 @@
     "api_ble_active": "ble_on",
     "api_ble_error_count": "5",
     "api_ble_state": "OK",
-    "api_ble_success_count": "16",
+    "api_ble_success_count": "18",
     "api_command_count": "22",
     "api_command_state": "OK",
     "api_command_wakes_count": "15",

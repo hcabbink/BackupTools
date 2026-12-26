@@ -2,7 +2,7 @@
 
 Backups of this Homey, made by BackupTools.
 
-Last backup: `backuptools-20261225-030028.json.gz`
+Last backup: `backuptools-20261226-030030.json.gz`
 
 - `backups/`: the backup files (restore them with BackupTools)
 - `flows/`, `advanced-flows/`: one readable file per Flow, in the same folders as on Homey

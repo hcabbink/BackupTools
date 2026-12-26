@@ -1,0 +1,429 @@
+{
+  "broken": false,
+  "cards": {
+    "act_adjust_current": {
+      "args": {
+        "current": "[[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charge_current",
+      "outputSuccess": [
+        "cond_current_up",
+        "cond_current_down"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "action",
+      "x": 4500,
+      "y": 420
+    },
+    "act_calc_running": {
+      "args": {
+        "value": "{{ round(( [[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_charge_current]] * 230 + [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.production]] - [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.delivery]] ) / 230) }}",
+        "variable": {
+          "id": "69521a70-b043-4588-9e1a-74279ffd5e9e",
+          "name": "Tesla Laadstroom"
+        }
+      },
+      "id": "homey:manager:logic:variable_set_number_math",
+      "outputSuccess": [
+        "cond_amps_sufficient"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "action",
+      "x": 3150,
+      "y": 420
+    },
+    "act_calc_start": {
+      "args": {
+        "value": "{{ min(16, max(6, round( [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.production]] / 230 ))) }}",
+        "variable": {
+          "id": "69521a70-b043-4588-9e1a-74279ffd5e9e",
+          "name": "Tesla Laadstroom"
+        }
+      },
+      "id": "homey:manager:logic:variable_set_number_math",
+      "outputSuccess": [
+        "act_set_current_start"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "action",
+      "x": 3750,
+      "y": 260
+    },
+    "act_cap_running": {
+      "args": {
+        "value": "{{ min(16, max(6, [[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]] )) }}",
+        "variable": {
+          "id": "69521a70-b043-4588-9e1a-74279ffd5e9e",
+          "name": "Tesla Laadstroom"
+        }
+      },
+      "id": "homey:manager:logic:variable_set_number_math",
+      "outputSuccess": [
+        "act_adjust_current"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "action",
+      "x": 4050,
+      "y": 420
+    },
+    "act_push_down": {
+      "args": {
+        "text": "Tesla ⬇️  Laadstroom verlaagd naar [[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]A (was [[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_charge_current]]A)",
+        "user": {
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "name": "Herrie Abbink"
+        }
+      },
+      "id": "homey:manager:mobile:push_text",
+      "ownerUri": "homey:manager:mobile",
+      "type": "action",
+      "x": 5400,
+      "y": 480
+    },
+    "act_push_start": {
+      "args": {
+        "text": "Tesla ☀️ Zonne-laden gestart op [[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]A (overschot: [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.production]]W)",
+        "user": {
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "name": "Herrie Abbink"
+        }
+      },
+      "id": "homey:manager:mobile:push_text",
+      "ownerUri": "homey:manager:mobile",
+      "type": "action",
+      "x": 5100,
+      "y": 260
+    },
+    "act_push_stop": {
+      "args": {
+        "text": "Tesla 🛑 Zonne-laden gestopt (10 min onvoldoende zon, netto afname: [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.delivery]]W)",
+        "user": {
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "name": "Herrie Abbink"
+        }
+      },
+      "id": "homey:manager:mobile:push_text",
+      "ownerUri": "homey:manager:mobile",
+      "type": "action",
+      "x": 6150,
+      "y": 580
+    },
+    "act_push_up": {
+      "args": {
+        "text": "Tesla ⬆️  Laadstroom verhoogd naar [[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]A (was [[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_charge_current]]A)",
+        "user": {
+          "id": "82934317-2789-42ca-a8f5-42b9f557da48",
+          "name": "Herrie Abbink"
+        }
+      },
+      "id": "homey:manager:mobile:push_text",
+      "ownerUri": "homey:manager:mobile",
+      "type": "action",
+      "x": 5400,
+      "y": 360
+    },
+    "act_set_current_start": {
+      "args": {
+        "current": "[[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charge_current",
+      "outputSuccess": [
+        "act_start"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "action",
+      "x": 4200,
+      "y": 260
+    },
+    "act_start": {
+      "args": {
+        "action": "start"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_on",
+      "outputSuccess": [
+        "act_push_start"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "action",
+      "x": 4650,
+      "y": 260
+    },
+    "act_stop": {
+      "args": {
+        "action": "stop"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_on",
+      "outputSuccess": [
+        "act_push_stop"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "action",
+      "x": 5700,
+      "y": 580
+    },
+    "act_wake": {
+      "args": {
+        "wait": "wait"
+      },
+      "id": "homey:device:695292ae-8b66-4cbe-ab4c-cfbe5d71578f:car_wake_up",
+      "outputSuccess": [
+        "delay_wake"
+      ],
+      "ownerUri": "homey:device:695292ae-8b66-4cbe-ab4c-cfbe5d71578f",
+      "type": "action",
+      "x": 3150,
+      "y": 260
+    },
+    "cond_amps_sufficient": {
+      "args": {
+        "operator": "gte",
+        "value1": "[[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]",
+        "value2": "6"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputFalse": [
+        "cond_import_high"
+      ],
+      "outputTrue": [
+        "act_cap_running"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 3600,
+      "y": 420
+    },
+    "cond_current_down": {
+      "args": {
+        "operator": "lt",
+        "value1": "[[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]",
+        "value2": "[[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_charge_current]]"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "act_push_down"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 4950,
+      "y": 480
+    },
+    "cond_current_up": {
+      "args": {
+        "operator": "gt",
+        "value1": "[[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]",
+        "value2": "[[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_charge_current]]"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "act_push_up"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 4950,
+      "y": 360
+    },
+    "cond_home": {
+      "args": {
+        "distance": 150,
+        "location": {
+          "id": 0,
+          "latitude": 51.9738285,
+          "longitude": 5.6699161,
+          "name": "Thuis (Homey-locatie)",
+          "url": ""
+        }
+      },
+      "id": "homey:device:5f74aa9c-1f35-4ceb-b5ea-fc06639c6964:location_on_site",
+      "outputTrue": [
+        "cond_plugged_in"
+      ],
+      "ownerUri": "homey:device:5f74aa9c-1f35-4ceb-b5ea-fc06639c6964",
+      "type": "condition",
+      "x": 450,
+      "y": 260
+    },
+    "cond_import_high": {
+      "args": {
+        "operator": "gte",
+        "value1": "[[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.delivery]]",
+        "value2": "400"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "delay_stop_10m"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 4050,
+      "y": 580
+    },
+    "cond_is_charging": {
+      "args": {
+        "state": "Charging"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "outputFalse": [
+        "cond_surplus_check"
+      ],
+      "outputTrue": [
+        "act_calc_running"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "condition",
+      "x": 2250,
+      "y": 260
+    },
+    "cond_not_complete": {
+      "args": {
+        "state": "Complete"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "inverted": true,
+      "outputTrue": [
+        "cond_soc"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "condition",
+      "x": 1350,
+      "y": 260
+    },
+    "cond_plugged_in": {
+      "args": {
+        "state": "Disconnected"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "inverted": true,
+      "outputTrue": [
+        "cond_not_complete"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "condition",
+      "x": 900,
+      "y": 260
+    },
+    "cond_soc": {
+      "args": {
+        "operator": "lt",
+        "value1": "[[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_soc_level]]",
+        "value2": "[[homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e|measure_charge_limit_soc]]"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "cond_is_charging"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 1800,
+      "y": 260
+    },
+    "cond_still_charging": {
+      "args": {
+        "state": "Charging"
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_state",
+      "outputTrue": [
+        "cond_still_import_high"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "condition",
+      "x": 4800,
+      "y": 580
+    },
+    "cond_still_import_high": {
+      "args": {
+        "operator": "gte",
+        "value1": "[[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.delivery]]",
+        "value2": "400"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "act_stop"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 5250,
+      "y": 580
+    },
+    "cond_surplus_check": {
+      "args": {
+        "operator": "gte",
+        "value1": "[[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.production]]",
+        "value2": "1400"
+      },
+      "id": "homey:manager:logic:equation",
+      "outputTrue": [
+        "act_wake"
+      ],
+      "ownerUri": "homey:manager:logic",
+      "type": "condition",
+      "x": 2700,
+      "y": 260
+    },
+    "delay_stop_10m": {
+      "args": {
+        "delay": {
+          "multiplier": 60,
+          "number": "10"
+        }
+      },
+      "outputSuccess": [
+        "cond_still_charging"
+      ],
+      "type": "delay",
+      "x": 4500,
+      "y": 580
+    },
+    "delay_wake": {
+      "args": {
+        "delay": {
+          "multiplier": 1,
+          "number": "20"
+        }
+      },
+      "outputSuccess": [
+        "act_calc_start"
+      ],
+      "type": "delay",
+      "x": 3450,
+      "y": 260
+    },
+    "start": {
+      "outputSuccess": [
+        "cond_home"
+      ],
+      "type": "start",
+      "x": 0,
+      "y": 420
+    },
+    "trig_cable": {
+      "args": {},
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_port_cable_changed",
+      "outputSuccess": [
+        "cond_home"
+      ],
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "trigger",
+      "x": 0,
+      "y": 260
+    },
+    "trig_cron": {
+      "args": {
+        "n": 5,
+        "type": "minute"
+      },
+      "id": "homey:manager:cron:every_nth",
+      "outputSuccess": [
+        "cond_home"
+      ],
+      "ownerUri": "homey:manager:cron",
+      "type": "trigger",
+      "x": 0,
+      "y": 100
+    }
+  },
+  "enabled": false,
+  "folder": "49a01198-a28b-48bf-9ec1-4614b85d0b87",
+  "id": "1dea3555-a1b1-478d-870a-b3f2d39bf9d3",
+  "name": "Tesla Zonne-laden",
+  "triggerable": true
+}

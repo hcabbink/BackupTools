@@ -26,7 +26,7 @@
   "name": "Helderheid Ochtend",
   "trigger": {
     "args": {
-      "time": "07:00"
+      "time": "08:00"
     },
     "id": "homey:manager:cron:time_exactly",
     "uri": "homey:flowcardtrigger:homey:manager:cron:time_exactly"
