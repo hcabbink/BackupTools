@@ -4,6 +4,7 @@
   "id": "ee03982e-617a-424c-937b-e83d0502d174",
   "name": "Back-up GitHub",
   "settings": {
+    "energy_exclude": false,
     "energy_value_constant": 0
   },
   "zone": "0b6fd823-7f98-4fc8-86fe-12b4814a7716"
