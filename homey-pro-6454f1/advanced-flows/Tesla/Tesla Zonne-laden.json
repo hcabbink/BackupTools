@@ -34,7 +34,7 @@
     },
     "act_calc_start": {
       "args": {
-        "value": "{{ min(16, max(6, round( [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.production]] / 230 ))) }}",
+        "value": "{{ min(16, max(5, round( [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.production]] / 230 ))) }}",
         "variable": {
           "id": "69521a70-b043-4588-9e1a-74279ffd5e9e",
           "name": "Tesla Laadstroom"
@@ -51,7 +51,7 @@
     },
     "act_cap_running": {
       "args": {
-        "value": "{{ min(16, max(6, [[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]] )) }}",
+        "value": "{{ min(16, max(5, [[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]] )) }}",
         "variable": {
           "id": "69521a70-b043-4588-9e1a-74279ffd5e9e",
           "name": "Tesla Laadstroom"
@@ -96,7 +96,7 @@
     },
     "act_push_stop": {
       "args": {
-        "text": "Tesla 🛑 Zonne-laden gestopt (10 min onvoldoende zon, netto afname: [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.delivery]]W)",
+        "text": "Tesla 🛑 Zonne-laden gestopt (5 min onvoldoende zon, netto afname: [[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.delivery]]W)",
         "user": {
           "id": "82934317-2789-42ca-a8f5-42b9f557da48",
           "name": "Herrie Abbink"
@@ -153,13 +153,20 @@
         "action": "stop"
       },
       "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charging_on",
-      "outputSuccess": [
-        "act_push_stop"
-      ],
       "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
       "type": "action",
       "x": 5700,
       "y": 580
+    },
+    "act_throttle_5a": {
+      "args": {
+        "current": 5
+      },
+      "id": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e:charge_current",
+      "ownerUri": "homey:device:1de6f625-6ba9-4953-8a29-6d6cf83c9c1e",
+      "type": "action",
+      "x": 4500,
+      "y": 700
     },
     "act_wake": {
       "args": {
@@ -178,7 +185,7 @@
       "args": {
         "operator": "gte",
         "value1": "[[homey:manager:logic|69521a70-b043-4588-9e1a-74279ffd5e9e]]",
-        "value2": "6"
+        "value2": "5"
       },
       "id": "homey:manager:logic:equation",
       "outputFalse": [
@@ -250,7 +257,8 @@
       },
       "id": "homey:manager:logic:equation",
       "outputTrue": [
-        "delay_stop_10m"
+        "delay_stop_5m",
+        "act_throttle_5a"
       ],
       "ownerUri": "homey:manager:logic",
       "type": "condition",
@@ -337,7 +345,8 @@
       },
       "id": "homey:manager:logic:equation",
       "outputTrue": [
-        "act_stop"
+        "act_stop",
+        "act_push_stop"
       ],
       "ownerUri": "homey:manager:logic",
       "type": "condition",
@@ -348,7 +357,7 @@
       "args": {
         "operator": "gte",
         "value1": "[[homey:device:b5a398e5-de7d-44cd-a6f5-a08ae52962ce|measure_power.production]]",
-        "value2": "1400"
+        "value2": "1100"
       },
       "id": "homey:manager:logic:equation",
       "outputTrue": [
@@ -359,11 +368,11 @@
       "x": 2700,
       "y": 260
     },
-    "delay_stop_10m": {
+    "delay_stop_5m": {
       "args": {
         "delay": {
           "multiplier": 60,
-          "number": "10"
+          "number": "5"
         }
       },
       "outputSuccess": [
