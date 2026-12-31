@@ -5,8 +5,8 @@
   "name": "Vocht Achter",
   "settings": {
     "climate_exclude": false,
-    "humidity_poll_interval": 300,
-    "temperature_poll_interval": 300,
+    "humidity_poll_interval": 65535,
+    "temperature_poll_interval": 65535,
     "zb_device_type": "enddevice",
     "zb_ieee_address": "7c:3e:82:37:c1:e9:00:00",
     "zb_manufacturer_name": "Third Reality, Inc",
