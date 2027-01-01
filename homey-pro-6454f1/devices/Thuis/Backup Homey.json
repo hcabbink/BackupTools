@@ -2,7 +2,7 @@
   "class": "other",
   "driverId": "homey:app:app.lrvdlinden.backuptools:location",
   "id": "bfeacb56-526c-4434-8415-c36965f852e5",
-  "name": "Back-up Homey",
+  "name": "Backup Homey",
   "settings": {
     "energy_exclude": false,
     "energy_value_constant": 0

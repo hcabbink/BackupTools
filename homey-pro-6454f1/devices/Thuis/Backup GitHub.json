@@ -2,7 +2,7 @@
   "class": "other",
   "driverId": "homey:app:app.lrvdlinden.backuptools:location",
   "id": "ee03982e-617a-424c-937b-e83d0502d174",
-  "name": "Back-up GitHub",
+  "name": "Backup GitHub",
   "settings": {
     "energy_exclude": false,
     "energy_value_constant": 0
